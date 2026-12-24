@@ -1,0 +1,6 @@
+{
+  "name": "JARVIS AI Personal Assistant",
+  "description": "Gemini-powered personal AI assistant with wake-word voice recognition, real-time web search, ElevenLabs speech synthesis, and an interactive holographic HUD.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

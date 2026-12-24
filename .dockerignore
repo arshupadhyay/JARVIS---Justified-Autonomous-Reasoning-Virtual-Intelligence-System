@@ -1,0 +1,22 @@
+# Dependencies and VCS
+node_modules
+.git
+.gitignore
+
+# Secrets and local environment files
+.env
+.env.*
+
+# Generated build artifacts
+dist
+build
+server.js
+coverage
+
+# Logs, OS metadata, and local dev docs
+*.log
+npm-debug.log*
+.DS_Store
+README.md
+Dockerfile
+.dockerignore
